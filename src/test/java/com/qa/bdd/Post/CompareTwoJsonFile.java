@@ -15,6 +15,8 @@ public class CompareTwoJsonFile {
 	
 	@Given("Validate Post call with compare two json files")
 	public void comparetwojsonfilecheck() throws IOException {
+		
+		System.out.println("Validate Post call with compare two json files");
 		String aFile = Files.readString(Paths.get("C:\\Users\\vijay\\Documents\\eclipse\\RestAssuredBDDFramework\\src\\test\\resources\\body1.json"));
         String bFile = Files.readString(Paths.get("C:\\Users\\vijay\\Documents\\eclipse\\RestAssuredBDDFramework\\src\\test\\resources\\body2.json"));
 	    
