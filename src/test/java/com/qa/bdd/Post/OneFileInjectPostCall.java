@@ -18,6 +18,8 @@ public class OneFileInjectPostCall {
 	
 	@Given("Validate Post call with one file injection")
 	public void fileinjectwithoutreading() {
+
+		System.out.println("========Validate Post call with one file injection=========");
 		//Inject the file directly without reading
 		File jsonFile = new File("C:\\Users\\vijay\\Documents\\eclipse\\RestAssuredBDDFramework\\src\\test\\resources\\body1.json");
 	    
